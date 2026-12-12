@@ -2,10 +2,6 @@
 
 Website giới thiệu chính thức của **Tiệm Photocopy - Văn Phòng Phẩm - Dụng Cụ Học Sinh Minh Trường** (hoạt động từ năm 2010) — *Dịch vụ nhanh chóng & chất lượng*.
 
-🌐 **Xem trực tiếp:** [https://cukennguyennhatthang.github.io/Photocopy-Minh-Truong/](https://cukennguyennhatthang.github.io/Photocopy-Minh-Truong/)
-
----
-
 ## 📍 Thông Tin Liên Hệ
 
 - **Địa chỉ:** Số 10 Nguyễn Hữu Cảnh, Ấp An Hưng, Xã An Phú, An Giang

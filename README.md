@@ -1,3 +1,7 @@
+<div align="center">
+
+<img src="./logo.PNG" alt="Photocopy-Minh-Truong Logo" width="180" />
+
 # 🖨️ Photocopy - Văn Phòng Phẩm Minh Trường
 
 Website giới thiệu chính thức của **Tiệm Photocopy - Văn Phòng Phẩm - Dụng Cụ Học Sinh Minh Trường** (hoạt động từ năm 2010) — *Dịch vụ nhanh chóng & chất lượng*.
